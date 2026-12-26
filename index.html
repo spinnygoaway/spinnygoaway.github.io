@@ -59,6 +59,9 @@ svg text{font-family:Atkinson,sans-serif}
 @keyframes spin{to{transform:rotate(1turn)}}
 @keyframes hit{0%{opacity:0;r:4px}30%{opacity:1}100%{opacity:0;r:30px}}
 
+.watch{max-width:900px;margin:0 auto 60px;text-align:center}
+.watch video{display:block;width:100%;height:auto;border-radius:10px;background:var(--leaf)}
+.watch .tall{display:none;max-width:400px;margin:auto}
 main .wrap{padding-top:52px;padding-bottom:52px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:52px}
 ul{padding-left:1.1em}li+li{margin-top:8px}.demo li+li{margin-top:0}
@@ -71,6 +74,7 @@ code{display:block;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;backgroun
 .more{margin-top:52px;max-width:760px}
 footer{background:var(--mist)}footer .wrap{padding-top:24px;padding-bottom:24px;font-size:16px}
 @media(max-width:900px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr);gap:36px}}
+@media(max-width:600px){.watch .tall{display:block}.watch .wide{display:none}}
 @media(max-width:520px){.wrap{padding:0 20px}.demo ol{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}#arc,#ring{animation:none!important}}
 </style>
@@ -128,6 +132,10 @@ footer{background:var(--mist)}footer .wrap{padding-top:24px;padding-bottom:24px;
 </div></header>
 
 <main><div class="wrap">
+  <section class="watch"><h2>Watch how it works (32 seconds)</h2>
+    <video class="wide" controls playsinline preload="none" width="1920" height="1080" poster="spinnygoaway.jpg" src="spinnygoaway.mp4" aria-label="How to set up and use SpinnyGoAway, with voiceover and captions"></video>
+    <video class="tall" controls playsinline preload="none" width="1080" height="1920" poster="spinnygoaway-vertical.jpg" src="spinnygoaway-vertical.mp4" aria-label="How to set up and use SpinnyGoAway, with voiceover and captions"></video>
+  </section>
   <div class="two">
     <section><h2>When to click it</h2>
       <ul><li>Wait about 10 seconds first. Nusuk may just be slow.</li><li>Click it once. If the circle comes back on another page, click it again.</li><li>If the page still doesn’t work, refresh it.</li></ul></section>
